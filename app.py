@@ -31,7 +31,7 @@ app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_prefix=1)
 
 
 def _ndjson(obj: dict) -> str:
-    return json.dumps(obj, ensure_ascii=False) + "\n"
+    return json.dumps(aobj, ensure_ascii=False) + "\n"
 
 
 @app.get("/")
