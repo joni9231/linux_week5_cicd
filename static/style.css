@@ -1,12 +1,12 @@
 :root {
-  --bg: #f4f5f7;
-  --panel: #ffffff;
-  --text: #1d2330;
-  --muted: #6b7280;
-  --accent: #2f5bea;
-  --user: #2f5bea;
-  --bot: #eef0f4;
-  --error: #b42318;
+  --bg: #1c1f24;
+  --panel: #252930;
+  --text: #e2e5e9;
+  --muted: #949ba6;
+  --accent: #7fa693;
+  --user: #3b5249;
+  --bot: #2c313a;
+  --error: #d47a7a;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
